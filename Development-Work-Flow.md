@@ -28,7 +28,7 @@ People should rotate through these roles so that everyone gets experience with e
 
 Note from Ron: Remember, you are in charge. Please don't think of me as telling you what to do. I'm putting down some structure to get things going, but it's up to the team to put it into practice and change the structure so that it works for everyone.
 
-#Gracious Professionalism
+# Gracious Professionalism
 
 Using version control and understanding the roles in the software development process are an aspect of professionalism. To go a step above professionalism is to implement gracious professionalism. Don't just comment your code but comment it in a way that makes your intentions plain and will help others understand your code. The same goes for your git commit messages.
 
