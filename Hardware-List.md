@@ -3,5 +3,5 @@ One of the most important pieces of information when programming an Op Modeis th
 
 The current hardware list is:
 
-The current hardware list:
+
 
