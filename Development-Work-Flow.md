@@ -12,13 +12,16 @@ Some general guielines:
 Roles: 
 
 1. Code Team: Responsible for checking out code and downloading code to the phone.
+   A. Operator: runs the computer
+   B. Programmers: suggest what code changes should be made.
 2. Phone Team: Responsible for making sure the phones are configured correctly and connected.
+   A. Operator: handles the phone
+   B. Backup: assist with troubleshooting phone issues.
 3. QA Team: Responsible for testing: making sure that the code does what we expect it to do.
 
-People should rotate through these roles so that everyone gets experience with each role.
+People can take on multiple roles. In general, the phone team shouldn't have too much work to do, so it makes sense that people in the Phone Team role should also be in the QA team role or the Code Team Programmer role.
 
-The Code team should just be two people. Only one person can be typing on the computer on one time. The other people on the code team should be watching and offering suggestions.
-
+People should rotate through these roles so that everyone gets experience with each role (especially the operator roles).
 
 
 
