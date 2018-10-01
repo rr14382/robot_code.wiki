@@ -15,4 +15,4 @@ This is a placeholder for descriptions of how to do common version control opera
 
 ## Merge a development branch to the master branch.
 
-# Merge changes on the master branch into a development branch.
+## Merge changes on the master branch into a development branch.
