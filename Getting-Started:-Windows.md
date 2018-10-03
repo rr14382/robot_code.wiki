@@ -44,12 +44,22 @@
       1. Accept the defaults.
       2. Android Studio will try to build the project.
          If it can't find something, it will present you with a
-         blue link. Click the link to install the missing component. 
+         blue link. Click the link to install the missing component.
+         It may look like Android Studio is not doing anything, but you
+         should see an indication that it is working. It might say:
+         "2 processes running". You will also see "spinning disks".
+
       3. When the build is complete you will see a message like:
 
                `Configuration 'compile' is obsolete...`
 
          You can ignore it.
         
+4. Disable Instant Run in Android Studio
+    1. Go to File | Settings
+    2. Click on Buid, Execution, Deployment | Instant Run
+    3. Uncheck "Enable Instant Run"
 
+
+       
 It may look like Android Studio is not doing anything, but you should see an indication that it is working. It might say "2 processes running". You will also see "spinning disks".
