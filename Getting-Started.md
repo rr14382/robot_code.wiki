@@ -26,20 +26,20 @@
 
 3. Get the shared robot code into Android Studio
 
-   A. Start Android Studio, click on "Check out project from Version Control".
-   B. Select "Git".
-   C. Click "Log in to GitHub..."
-   D. Click "Create API Token"
-   E. Enter your github username and password.
-   F. Click "Login"
-   G. Enter the URL:
+   1. Start Android Studio, click on "Check out project from Version Control".
+   2. Select "Git".
+   3. Click "Log in to GitHub..."
+   4. Click "Create API Token"
+   5. Enter your github username and password.
+   6. Click "Login"
+   7. Enter the URL:
 
       https://github.com/rr14382/robot_code.git
       
-   H. Click "Test". It should be successful. If it can't find git
+   8. Click "Test". It should be successful. If it can't find git
       stop and restart Android Studio and try again.
 
-   I. Once the test is successful, click "Clone".
+   9. Once the test is successful, click "Clone".
 
       1. Accept the defaults
       2. Android Studio will try to build the project.
