@@ -61,5 +61,4 @@
     3. Uncheck "Enable Instant Run"
 
 
-       
-It may look like Android Studio is not doing anything, but you should see an indication that it is working. It might say "2 processes running". You will also see "spinning disks".
+You are now ready to start working with the code.
