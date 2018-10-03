@@ -10,19 +10,19 @@
 
 2. Download Git
 
-   A. Browse to:
+   1. Browse to:
 
              https://git-scm.com/download/win
 
-   B. Click "Save file"
-   C. Run the installer.
-   D. Use the defaults except when prompted for an editor.
-   E. When prompted for an editor. Choose one that you want.
+   2. Click "Save file"
+   3. Run the installer.
+   4. Use the defaults except when prompted for an editor.
+   5. When prompted for an editor. Choose one that you want.
       If you don't know what to choose, choose "Notepad++"
       If it is not installed, you will have to click a blue
       link to install it. The link will take you to a download
       page.
-   F. Continue installing git. Again, defaults are ok.
+   6. Continue installing git. Again, defaults are ok.
 
 3. Get the shared robot code into Android Studio
 
