@@ -43,7 +43,7 @@
 
       1. Accept the defaults.
       2. Android Studio will try to build the project.
-         If it can't find somehting, it will present you with a
-         blue link.
+         If it can't find something, it will present you with a
+         blue link. Click the link to install the missing component. 
 
 It may look like Android Studio is not doing anything, but you should see an indication that it is working. It might say "2 processes running". You will also see "spinning disks".
