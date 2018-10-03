@@ -60,5 +60,10 @@
     2. Click on Buid, Execution, Deployment | Instant Run
     3. Uncheck "Enable Instant Run"
 
+5. Create a new Git branch where you can work. In Android Studio:
+
+    1. Go to VCS |  Git | Branches | New Branch
+    2. For a branch name use a short, memorable string containing your name.
+    3. Go to VCS | Git an click "Push".
 
 You are now ready to start working with the code.
