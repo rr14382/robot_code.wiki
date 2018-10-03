@@ -1,8 +1,8 @@
 1. Download/install Android Studio
 
-   A. Download installer:
+   A. Download installer (android-studio-ide-181.5014246-windows.exe):
 
-      android-studio-ide-181.5014246-windows.exe
+      [https://developer.android.com/studio/](https://developer.android.com/studio/)
 
    B. Run the installer, accept the defaults.
    C. Shut down Android Studio. This is important
