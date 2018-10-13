@@ -1,3 +1,6 @@
+## Robot Videos
+* [Mechanical  Paradox Cubed](https://www.youtube.com/watch?v=HhQyQXntn8M)
+
 ## FTC Tutorials
 
 * [FTC Tutorials: Android Studio Install and Setup](https://www.youtube.com/watch?v=uTjYo9w0TaY&list=PLJIJCo7cYsE-ma0iYtbCf27s7zgLq-73i)
