@@ -4,4 +4,4 @@
 
 2. Maybe mount the camera at 5.75'' above the floor.
 
-3. Mabe:  [Vuforia.setFrameFormat(PIXEL_FORMAT.RGB565, true)](https://ftcforum.usfirst.org/forum/ftc-technology/android-studio/49652-how-to-use-opencv-with-vuforia)
+3. Maybe:  [Vuforia.setFrameFormat(PIXEL_FORMAT.RGB565, true)](https://ftcforum.usfirst.org/forum/ftc-technology/android-studio/49652-how-to-use-opencv-with-vuforia)
