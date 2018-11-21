@@ -1,4 +1,4 @@
-Note that there are different robot initial orientationsused in:
+Note that there are different robot initial orientations used in:
 
        ConceptVuforiaNavRoverRuckus.java -- the foundation of our autonomous code
 
