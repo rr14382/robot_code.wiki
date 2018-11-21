@@ -1,0 +1,13 @@
+Note that there are different robot initial orientationsused in:
+
+       ConceptVuforiaNavRoverRuckus.java -- the foundation of our autonomous code
+
+and 
+
+       ConcetpVuforiaNavigationWebcam.java
+
+In ConceptVuforiaNavRoverRuckus.java, the robot starts out facing in the positive x direction, with its left side to the positive y direction.
+
+In ConcetpVuforiaNavigationWebcam.java, the robot starts out with the front toward the poitive y axis and the left side in the direction of the negative x axis.
+
+
