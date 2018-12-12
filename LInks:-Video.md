@@ -8,6 +8,7 @@
 * [Drive Trains](https://www.youtube.com/watch?v=PeOE1KYRT80)
 * [Ball Bearing Linear Slides](https://www.youtube.com/watch?v=oNBSeOPiClE)
 * [10 Mechanical Tips and Tricks](https://www.youtube.com/watch?v=sTi1TIVPmoA)
+* [Rack and Pinion Lifter](https://www.youtube.com/watch?v=TpCnGLkPfMw)
 
 ## FTC Tutorials
 
