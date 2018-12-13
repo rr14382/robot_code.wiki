@@ -9,6 +9,7 @@
 * [Ball Bearing Linear Slides](https://www.youtube.com/watch?v=oNBSeOPiClE)
 * [10 Mechanical Tips and Tricks](https://www.youtube.com/watch?v=sTi1TIVPmoA)
 * [Rack and Pinion Lifter](https://www.youtube.com/watch?v=TpCnGLkPfMw)
+* [FTC 11574 - Latching with jointed arm](https://www.youtube.com/watch?v=yD3uoU8ZXC0)
 
 ## FTC Tutorials
 
