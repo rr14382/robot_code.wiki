@@ -10,7 +10,12 @@
 * [10 Mechanical Tips and Tricks](https://www.youtube.com/watch?v=sTi1TIVPmoA)
 * [Rack and Pinion Lifter](https://www.youtube.com/watch?v=TpCnGLkPfMw)
 * [FTC 11574 - Latching with jointed arm](https://www.youtube.com/watch?v=yD3uoU8ZXC0)
+* [FTC 11574 - League Meet](https://www.youtube.com/watch?v=8qi-S0g363s)
+* [FTC 11574 - Side View](https://www.youtube.com/watch?v=VmForhTCyes)
 * [FTC 10219 - Rack and Pinion Landing](https://www.youtube.com/watch?v=-v-b0cuB-ok)
+* [Cube-shaped structure latching](https://www.youtube.com/watch?v=5SMFzgQ6UNA)
+* [FTC 12645 Rack and Pinion Landing](https://www.youtube.com/watch?v=tNvY-RUiFd4)
+* [FTC 14373 - Latching rack and pinion?](https://www.youtube.com/watch?v=Dhfw-hE8YCM)
 
 
 ## FTC Tutorials
