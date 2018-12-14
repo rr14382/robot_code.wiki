@@ -2,6 +2,7 @@
 * [Rev HUB IMU (Inertial Measurement Unit)](https://www.youtube.com/watch?v=PYrMdwrPjTs)
 * [Cable Management](https://www.youtube.com/watch?v=9u3Z0XrrXKQ)
 * [Rev Expansion Hub Overview](https://www.youtube.com/watch?v=yGv-x99glP4)
+* [REV Rover Ruckkus Prototype (example lifter)](https://www.youtube.com/watch?v=BkHIKwsIb8Y)
 
 ## Robot Videos
 * [Mechanical  Paradox Cubed](https://www.youtube.com/watch?v=HhQyQXntn8M)
@@ -22,6 +23,7 @@
 * [How to make a linear slide](https://www.youtube.com/watch?v=mbSP4dkfD2g)
 * [80/20 Inc Linear Motion](https://www.youtube.com/watch?v=_ajfmUNBVjo)
 * [Rev Robotics Linear Motion Kit](https://www.youtube.com/watch?v=ZQnRWL-EeTs)
+* [REV Linear Slide V2 Tutorial FIRST Global 2018](https://www.youtube.com/watch?v=JNEVhNkK_4U)
 
 ## FTC Tutorials
 
