@@ -9,3 +9,9 @@
 * [Rev Build Guide - How to use the parts in the robotics kit](http://www.revrobotics.com/content/docs/BuildingSystem-Guide.pdf)
 * [Rev Linear Motion Guide](http://www.revrobotics.com/content/docs/15mmLinearMotion-Guide.pdf)
 * [Drive Train Guide](http://www.revrobotics.com/content/docs/ChainDriveTrain-Guide.pdf)
+
+## Parts Suppliers
+* [Rev Robotics](http://www.revrobotics.com/)
+* [Stock Drive Products / Sterling Instrument](https://shop.sdp-si.com/catalog)
+* [Adafruit Industries](https://www.adafruit.com/)
+* [DADCO - Nitrogen Gas Springs (alternative to surgical tubing)](https://www.dadco.net/products/nitrogen-gas-springs/)
