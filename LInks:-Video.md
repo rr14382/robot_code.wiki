@@ -18,6 +18,11 @@
 * [FTC 14373 - Latching rack and pinion?](https://www.youtube.com/watch?v=Dhfw-hE8YCM)
 
 
+## Linear Motion
+* [How to make a linear slide](https://www.youtube.com/watch?v=mbSP4dkfD2g)
+* [80/20 Inc Linear Motion](https://www.youtube.com/watch?v=_ajfmUNBVjo)
+* [Rev Robotics Linear Motion Kit](https://www.youtube.com/watch?v=ZQnRWL-EeTs)
+
 ## FTC Tutorials
 
 * [FTC Tutorials: Android Studio Install and Setup](https://www.youtube.com/watch?v=uTjYo9w0TaY&list=PLJIJCo7cYsE-ma0iYtbCf27s7zgLq-73i)
