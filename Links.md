@@ -14,6 +14,7 @@
 * [Rev Linear Motion Guide](http://www.revrobotics.com/content/docs/15mmLinearMotion-Guide.pdf)
 * [Drive Train Guide](http://www.revrobotics.com/content/docs/ChainDriveTrain-Guide.pdf)
 * [Rev Robotics Tools](http://www.revrobotics.com/ftc/hardware-tools/tools/)
+* Rev has a recommended tool list in their [15MM Building System Guide](http://www.revrobotics.com/content/docs/BuildingSystem-Guide.pdf)
 
 ## Tetrix
 * [Tetrix Robotics (pitsco.com)](https://www.pitsco.com/Shop/TETRIX-Robotics)
