@@ -19,3 +19,6 @@
 * [Stock Drive Products / Sterling Instrument](https://shop.sdp-si.com/catalog)
 * [Adafruit Industries](https://www.adafruit.com/)
 * [DADCO - Nitrogen Gas Springs (alternative to surgical tubing)](https://www.dadco.net/products/nitrogen-gas-springs/)
+
+## Background
+* [Nice article on neural networks, the technology behind Google's Tensor Flow](https://arstechnica.com/science/2018/12/how-computers-got-shockingly-good-at-recognizing-images/)
